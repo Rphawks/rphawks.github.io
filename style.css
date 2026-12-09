@@ -221,6 +221,16 @@ a.brown_edu:hover {
 	transition: 0.15s;
 }
 
+a.quooker {
+	color: #e62249;
+	text-decoration: none;
+}
+
+a.quooker:hover {
+	text-shadow: 0px 0px 8px #e62249;
+	transition: 0.15s;
+}
+
 a:active {
   color: inherit;
 }
@@ -671,6 +681,17 @@ table {
   animation-fill-mode: forwards;
 }
 
+.logi-img{
+	width: 50%;
+    max-width: 40vw;
+	height:auto
+}
+
+.logi-img2{
+    max-width: 20vw;
+}
+
+
 @keyframes fadeIn {
   0% {opacity:0;}
   100% {opacity:1;}
@@ -787,8 +808,6 @@ span.dark{
 	flex-grow: 1;
 }
 
-
-
 ::-webkit-scrollbar {
   width: 5px;
 }
@@ -817,6 +836,14 @@ span.dark{
 	}
 	.archstackflex-container{
 		flex-direction: column;
+	}
+	.twelvecolumn{
+		flex-direction: column;
+		gap: 1rem;
+	}
+	.twelvecolumn-reverse{
+		flex-direction: column-reverse;
+		gap: 1rem;
 	}
 	.portitem{
 		height:auto;
@@ -864,6 +891,17 @@ span.dark{
 	.flex-container {
 		flex-direction:column;
 	}
+	.eightcolumn-reverse{
+		flex-direction: column-reverse;
+		gap: 1rem;
+	}
+	.logi-img{
+		width:100%;
+		max-width:80vw
+	}
+	.logi-img2{
+    max-width: 60vw;
+	}
 	.porttext {
     text-indent: 0px;
 	}
@@ -889,7 +927,7 @@ span.dark{
 		display:none;
 	}
 	.sideimg{
-	max-width:60vw;
+		max-width:60vw;
 	}
 	.stuckcontainer {
 		gap:0;
@@ -932,6 +970,17 @@ span.dark{
 	}
 	.flex-container {
 		flex-direction:column;
+	}
+	.eightcolumn-reverse{
+		flex-direction: column-reverse;
+		gap: 1rem;
+	}
+	.logi-img{
+		width:100%;
+		max-width:80vw
+	}
+	.logi-img2{
+    max-width: 60vw;
 	}
 	.porttext {
     text-indent: 0px;
